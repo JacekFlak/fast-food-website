@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍔 Lublin Burgers - Najlepsze burgery w mieście</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a class="logo" href="index.html" aria-label="Przejdź do strony głównej Lublin Burgers">Lublin Burgers</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#about">O nas</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+                <div class="lang-switch" aria-label="Wybór języka">
+                    <button class="lang-btn active" data-lang="pl" type="button">PL</button>
+                    <button class="lang-btn" data-lang="en" type="button">EN</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle">Menu</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Najlepsze Burgery w Lublinie</h1>
+            <p>Smaczne, świeże i przygotowane z pasją na każde zamówienie</p>
+            <a href="#menu" class="cta-button">Sprawdź Menu</a>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2>Nasze Menu</h2>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">🍽️ Wszystkie</button>
+                <button class="filter-btn" data-filter="burgers">🍔 Burgery</button>
+                <button class="filter-btn" data-filter="wraps">🌯 Wrapy</button>
+                <button class="filter-btn" data-filter="snacks">🍟 Przekąski</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid"></div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2>Nasza Galeria</h2>
+            <div class="gallery-carousel">
+                <button class="gallery-nav gallery-nav-prev" id="galleryPrev" type="button" aria-label="Poprzednie posty">&#10094;</button>
+                <div class="gallery-grid" id="galleryGrid"></div>
+                <button class="gallery-nav gallery-nav-next" id="galleryNext" type="button" aria-label="Następne posty">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2>O Nas</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Tradycja Smaku od 2015 roku</h3>
+                    <p>
+                        W Lublin Burgers stawiamy na najwyższą jakość składników i tradycyjne, 
+                        sprawdzone przepisy. Każdy nasz burger jest przygotowywany z dbałością 
+                        o detale i pasją do dobrego jedzenia.
+                    </p>
+                    <ul class="about-list">
+                        <li>✓ Świeże, naturalne składniki</li>
+                        <li>✓ Przygotowanie na zamówienie</li>
+                        <li>✓ Bułki pieczone każdego dnia</li>
+                        <li>✓ Mięso od lokalnych dostawców</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Kontakt i Lokalizacja</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Godziny Otwarcia</h3>
+                    <p>Poniedziałek - Niedziela<br>11:00 - 22:00</p>
+                    
+                    <h3 style="margin-top: 30px;">Adres</h3>
+                    <p>ul. Krakowskie Przedmieście 20<br>20-002 Lublin</p>
+                    
+                    <h3 style="margin-top: 30px;">Telefon</h3>
+                    <p><a href="tel:+48817420000">+48 (81) 742 0000</a></p>
+                    
+                    <h3 style="margin-top: 30px;">Email</h3>
+                    <p><a href="mailto:info@lublinburgers.pl">info@lublinburgers.pl</a></p>
+
+                    <div class="social-links" style="margin-top: 30px;">
+                        <a href="https://facebook.com" target="_blank">Facebook</a>
+                        <a href="https://instagram.com" target="_blank">Instagram</a>
+                        <a href="https://tiktok.com" target="_blank">TikTok</a>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe class="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2559.7776129893726!2d22.5634!3d51.2465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ec702e1234567%3A0x1234567890abcdef!2sul.%20Krakowskie%20Przedmie%C5%9Bcie%2020%2C%20Lublin!5e0!3m2!1spl!2spl!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="container">
+            <h2>Opinie Naszych Klientów</h2>
+            <div class="reviews-grid" id="reviewsGrid"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Lublin Burgers. Wszystkie prawa zastrzeżone.</p>
+            <p>Przygotowujemy pyszne burgery z pasją i dbałością o każdy szczegół.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
